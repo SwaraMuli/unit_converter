@@ -1,0 +1,31 @@
+.container{
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: blueviolet;
+    
+}
+
+body{
+     text-align: center;
+   
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#convert-btn{
+    background-color: whitesmoke;
+    color: purple;
+    margin-top: 10px;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+  
+}
+
+input{
+    margin-bottom: 10px;
+    border-color: wheat;
+    background-color: blueviolet;
+    padding: 40px 10px;
+}
